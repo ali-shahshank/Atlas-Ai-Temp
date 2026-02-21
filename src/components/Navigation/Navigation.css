@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  padding: 24px !important;
+}
+
+nav img {
+  height: 32px !important;
+  width: auto !important;
+}
+
+@media (max-width: 599px) {
+  nav {
+    padding: 16px !important;
+  }
+  nav img {
+    height: 24px !important;
+    width: auto !important;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 905px) {
+  nav {
+    padding: 16px 16px !important;
+  }
+  nav img {
+    height: 28px !important;
+    width: auto !important;
+  }
+}
+
+.navbar-toggler {
+  width: 60px !important;
+  border: none !important;
+}
+
+.navbar-toggler:hover {
+  background-color: var(--primary-hover) !important;
+}
+
+.navbar-toggler:active {
+  border: none !important;
+}
+
+.offcanvas {
+  background-color: var(--primary-background) !important;
+  padding: 24px 16px !important;
+}
+
+.offcanvas-body {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+}
+
+.offcanvas .btn-close {
+  background-color: rgba(255, 255, 255, 0.363) !important;
+  border-radius: 50px !important;
+}
+
+.offcanvas .btn-close:active {
+  border: none !important;
+}
+
+.offcanvas li {
+  padding: 8px 16px !important;
+  border-radius: 8px !important;
+  margin-bottom: 8px !important;
+}
+
+.offcanvas li:hover {
+  background-color: var(--primary-hover) !important;
+}
+.offcanvas i {
+  margin-right: 12px !important;
+}
+
+.offcanvas hr {
+  margin: 24px 0px !important;
+  color: white !important;
+}

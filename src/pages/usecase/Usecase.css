@@ -1,0 +1,180 @@
+#usecase-header {
+  padding: 64px 24px !important;
+  margin: 0px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: center !important;
+}
+#usecase-img-container {
+  display: flex !important;
+  justify-content: start !important;
+  align-items: start !important;
+  height: 380px !important;
+  min-width: 100% !important;
+  margin: 0px !important;
+  padding: 0px !important;
+}
+
+#usecase-img-container img {
+  min-width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  border-radius: 28px !important;
+}
+
+#usecase-header-text {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  padding: 32px 0px 0px 0px !important;
+  text-align: center !important;
+}
+
+@media (max-width: 599px) {
+  #usecase-header {
+    padding: 40px 16px !important;
+  }
+
+  #usecase-img-container {
+    height: 300px !important;
+    padding: 0px !important;
+  }
+
+  #usecase-header-text {
+    padding: 24px 0px 0px 0px !important;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 768px) {
+  #usecase-header {
+    padding: 48px 16px !important;
+  }
+
+  #usecase-img-container {
+    height: 300px !important;
+    padding: 0px !important;
+  }
+
+  #usecase-header-text {
+    padding: 24px 0px 0px 0px !important;
+  }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+  #usecase-header {
+    padding: 48px 24px !important;
+  }
+
+  #usecase-img-container {
+    height: 338px !important;
+    padding: 0px !important;
+  }
+
+  #usecase-header-text {
+    padding: 32px 0px 0px 0px !important;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1440px) {
+  #usecase-header {
+    padding: 64px 24px !important;
+  }
+
+  #usecase-img-container {
+    height: 380px !important;
+    padding: 0px !important;
+  }
+
+  #usecase-header-text {
+    padding: 32px 0px 0px 0px !important;
+  }
+}
+
+/* Usecase Card */
+
+#usecase-card {
+  padding: 64px 24px !important;
+}
+
+#usecase-card-img-container {
+  height: 300px !important;
+}
+
+#usecase-card-img-container img {
+  border-radius: 28px !important;
+}
+
+#usecase-card-body {
+  padding: 24px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: start !important;
+}
+
+#usecase-card-body h4 {
+  margin: 24px 0px 32px 0px !important;
+}
+
+@media (max-width: 599px) {
+  #usecase-card {
+    padding: 20px 16px !important;
+  }
+  #usecase-card-img-container {
+    height: 200px !important;
+  }
+  #usecase-card-img-container img {
+    min-width: 100% !important;
+  }
+  #usecase-card-body {
+    padding: 16px !important;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 768px) {
+  #usecase-card {
+    padding: 40px 16px !important;
+  }
+  #usecase-card-img-container {
+    height: 220px !important;
+    width: auto !important;
+  }
+  #usecase-card-img-container img {
+    width: auto !important;
+  }
+  #usecase-card-body {
+    padding: 16px !important;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  #usecase-card {
+    padding: 48px 24px !important;
+  }
+  #usecase-card-img-container {
+    height: auto !important;
+  }
+  #usecase-card-img-container img {
+    width: auto !important;
+    height: 100% !important;
+  }
+  #usecase-card-body {
+    padding: 16px !important;
+  }
+}
+
+@media (min-width: 1025px) and (max-width: 1440px) {
+  #usecase-card {
+    padding: 64px 24px !important;
+  }
+  #usecase-card-img-container {
+    height: auto !important;
+  }
+  #usecase-card-img-container img {
+    width: auto !important;
+    height: 100% !important;
+  }
+  #usecase-card-body {
+    padding: 16px !important;
+  }
+}

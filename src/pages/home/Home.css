@@ -1,0 +1,253 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--primary-background) !important;
+}
+
+#hero {
+  padding: 64px 24px !important;
+}
+
+@media (max-width: 599px) {
+  #hero {
+    padding: 40px 16px !important;
+    margin: 0px !important;
+  }
+}
+
+@media (min-width: 599px) and (max-width: 768px) {
+  #hero {
+    padding: 40px 16px !important;
+    margin: 0px !important;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 905px) {
+  #hero {
+    padding: 48px 24px !important;
+    margin: 0px !important;
+  }
+}
+
+@media (min-width: 906px) and (max-width: 1440px) {
+  #hero {
+    padding: 64px 24px !important;
+    margin: 0px !important;
+  }
+}
+/* Header */
+#header {
+  max-width: 960px !important;
+  height: auto !important;
+}
+
+/* Banner */
+#banner {
+  height: 500px !important;
+  min-width: 100% !important;
+  border-radius: 28px !important;
+}
+
+#banner video {
+  object-fit: cover !important;
+  height: 100% !important;
+  width: 100% !important;
+  border-radius: 28px !important;
+}
+
+@media (max-width: 598px) {
+  #banner {
+    height: 300px !important;
+    min-width: 100% !important;
+  }
+}
+
+@media (min-width: 599px) and (max-width: 768px) {
+  #banner {
+    height: 330px !important;
+    min-width: 100% !important;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  #banner {
+    height: 378px !important;
+    min-width: 100% !important;
+  }
+}
+
+@media (min-width: 1025px) and (max-width: 1440px) {
+  #banner {
+    height: 460px !important;
+    min-width: 100% !important;
+  }
+}
+
+@media (min-width: 1441px) and (max-width: 1600px) {
+  #banner {
+    height: 486px !important;
+    min-width: 100% !important;
+  }
+}
+
+/* Features */
+#features {
+  padding: 64px 24px !important;
+}
+
+#features img {
+  width: 600px !important;
+  height: 420px !important;
+  border-radius: 16px !important;
+}
+
+@media (max-width: 599px) {
+  #features {
+    padding: 40px 16px !important;
+    min-width: 100%;
+  }
+
+  #features img {
+    height: 300px !important;
+    min-width: 100% !important;
+    margin-bottom: 24px !important;
+  }
+}
+
+@media (min-width: 599px) and (max-width: 768px) {
+  #features {
+    padding: 40px 16px !important;
+    min-width: 100%;
+  }
+  #features img {
+    height: 330px !important;
+    min-width: 100% !important;
+    margin-bottom: 24px !important;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  #features {
+    padding: 65px 24px !important;
+    min-width: 100%;
+  }
+  #features img {
+    height: 330px !important;
+    min-width: 100% !important;
+    margin-bottom: 24px !important;
+  }
+}
+
+/* Use-Case */
+#use-case {
+  padding: 64px 24px !important;
+}
+
+#use-case img {
+  width: 600px !important;
+  height: 420px !important;
+  border-radius: 16px !important;
+}
+
+@media (max-width: 599px) {
+  #use-case {
+    padding: 40px 16px !important;
+    min-width: 100%;
+  }
+
+  #use-case img {
+    height: 300px !important;
+    min-width: 100% !important;
+    margin-bottom: 24px !important;
+  }
+}
+
+@media (min-width: 599px) and (max-width: 768px) {
+  #use-case {
+    padding: 40px 16px !important;
+    min-width: 100%;
+  }
+  #use-case img {
+    height: 330px !important;
+    min-width: 100% !important;
+    margin-bottom: 24px !important;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  #use-case {
+    padding: 65px 24px !important;
+    min-width: 100%;
+  }
+  #use-case img {
+    height: 330px !important;
+    min-width: 100% !important;
+    margin-bottom: 24px !important;
+  }
+}
+
+/* card */
+
+#hero-card {
+  padding: 64px 24px !important;
+}
+
+@media (max-width: 599px) {
+  #hero-card {
+    padding: 40px 16px !important;
+  }
+}
+
+#cta-card {
+  padding: 24px !important;
+  border-radius: 16px !important;
+  border: 1px solid var(--secondary) !important;
+}
+
+@media (max-width: 599px) {
+  #cta-card {
+    padding: 40px 16px !important;
+  }
+}
+
+@media (max-width: 599px) {
+  #cta-card {
+    padding: 12px !important;
+  }
+}
+
+@media (min-width: 599px) and (max-width: 768px) {
+  #cta-card {
+    padding: 16px !important;
+  }
+}
+
+#cta-card img {
+  border-radius: 8px !important;
+}
+
+#card-body {
+  padding: 16px 16px 0px 16px !important;
+}
+
+@media (max-width: 599px) {
+  #card-body h4 {
+    padding-bottom: 32px !important;
+  }
+  #card-body p {
+    padding-bottom: 32px !important;
+  }
+}
+
+@media (min-width: 599px) and (max-width: 768px) {
+  #card-body h4 {
+    padding-bottom: 32px !important;
+  }
+  #card-body p {
+    padding-bottom: 32px !important;
+  }
+}

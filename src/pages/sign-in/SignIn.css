@@ -1,0 +1,196 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  padding: 0px !important;
+}
+
+#signin-form-container {
+  padding: 64px 24px !important;
+  margin: 0 auto !important;
+}
+
+#signin-form-container form {
+  padding: 32px 24px !important;
+  border: 1px solid var(--secondary) !important;
+  border-radius: 28px !important;
+}
+#image-container {
+  padding: 64px 24px !important;
+}
+
+form {
+  padding: 24px 24px !important;
+  width: 500px !important;
+}
+
+.signin-button-container {
+  display: flex !important;
+  flex-direction: row;
+  justify-content: end !important;
+  align-items: center;
+  padding: 24px 0px !important;
+}
+
+#signin-button {
+  height: auto !important;
+  width: auto !important;
+}
+
+.forgot-password-container a {
+  color: var(--secondary) !important;
+}
+
+small {
+  color: var(--secondary) !important;
+}
+
+span {
+  color: white !important;
+  font-weight: 500 !important;
+}
+
+#image-container img {
+  border-radius: 28px !important;
+  height: 500px !important;
+  width: 500px !important;
+}
+
+@media (max-width: 599px) {
+  #form-container {
+    padding: 40px 16px 20px 16px !important;
+  }
+
+  #image-container {
+    padding: 20px 16px !important;
+  }
+
+  #image-container img {
+    width: 100% !important;
+    height: 300px !important;
+  }
+
+  form {
+    padding: 16px !important;
+    width: 100% !important;
+  }
+
+  .signin-button-container {
+    display: flex !important;
+    flex-direction: row;
+    justify-content: end !important;
+    align-items: center;
+    padding: 24px 0px !important;
+  }
+
+  #signin-button {
+    height: auto !important;
+    width: 100% !important;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 768px) {
+  #form-container {
+    padding: 40px 16px 20px 16px !important;
+  }
+
+  #image-container {
+    padding: 40px 16px 20px 16px !important;
+  }
+
+  #image-container img {
+    width: 100% !important;
+    height: 340px !important;
+  }
+
+  form {
+    padding: 16px !important;
+    width: 100% !important;
+  }
+
+  .signin-button-container {
+    display: flex !important;
+    flex-direction: row;
+    justify-content: end !important;
+    align-items: center;
+    padding: 24px 0px !important;
+  }
+
+  #signin-button {
+    height: auto !important;
+    width: auto !important;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  #form-container {
+    padding: 48px 24px !important;
+  }
+
+  #image-container {
+    padding: 48px 24px !important;
+  }
+  #image-container img {
+    width: 380px !important;
+    height: 380px !important;
+  }
+
+  form {
+    padding: 24px !important;
+    width: 100% !important;
+  }
+
+  .signin-button-container {
+    display: flex !important;
+    flex-direction: row;
+    justify-content: end !important;
+    align-items: center;
+    padding: 24px 0px !important;
+  }
+
+  #signin-button {
+    height: auto !important;
+    width: auto !important;
+  }
+}
+
+@media (min-width: 1025px) and (max-width: 1440px) {
+  #form-container {
+    padding: 64px 24px !important;
+  }
+
+  #image-container {
+    padding: 64px 24px !important;
+  }
+
+  #image-container img {
+    width: 500px !important;
+    height: 500px !important;
+  }
+
+  form {
+    padding: 24px !important;
+    width: 500px !important;
+  }
+
+  .signin-button-container {
+    display: flex !important;
+    flex-direction: row;
+    justify-content: end !important;
+    align-items: center;
+    padding: 24px 0px !important;
+  }
+
+  #signin-button {
+    height: auto !important;
+    width: auto !important;
+  }
+}

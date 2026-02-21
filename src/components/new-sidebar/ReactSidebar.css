@@ -1,0 +1,230 @@
+#chat-page {
+  height: 100vh !important;
+  background-color: blue !important;
+}
+
+#sidebar {
+  margin: 0px !important;
+  padding: 24px 16px !important;
+  height: 100vh !important;
+  background-color: blue;
+}
+
+#sidebar-logo-container {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  margin: 0px !important;
+}
+
+#sidebar-logo-container img {
+  height: 32px !important;
+}
+
+ul {
+  list-style: none !important;
+  margin: 0px !important;
+  padding: 0px !important;
+}
+
+.offcanvas {
+  width: 256px !important;
+  height: 100vh !important;
+  padding: 24px 16px !important;
+  background-color: var(--primary-background) !important;
+}
+
+.offcanvas-header {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  margin: 0px !important;
+  padding: 0px !important;
+}
+
+.offcanvas-header i {
+  height: 24px !important;
+  width: 24px !important;
+}
+
+.offcanvas img {
+  height: 32px !important;
+}
+
+.offcanvas-body {
+  padding: 0px !important;
+  margin: 0px !important;
+}
+
+/* Chat Action */
+
+#chat-actions {
+  margin: 64px 0px !important;
+  padding: 0px !important;
+}
+
+#chat-actions ul {
+  margin: 0 !important;
+  padding: 0 !important;
+  gap: 0px !important;
+  list-style: none !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: start !important;
+  align-items: start !important;
+}
+
+#chat-actions ul li {
+  width: 100% !important;
+  padding: 8px 16px !important;
+  border-radius: 8px !important;
+}
+
+#chat-actions ul li a {
+  display: flex !important;
+  justify-content: start !important;
+  align-items: center !important;
+  text-decoration: none !important;
+  color: white !important;
+}
+
+/* Chats */
+
+#chats {
+  height: 100% !important;
+  width: 100% !important;
+  margin: 0px 0px 64px 0px !important;
+  padding: 0px !important;
+  overflow: scroll !important;
+}
+
+#chats p {
+  font-size: 16px !important;
+  padding: 8px 16px !important;
+  margin: 0px !important;
+  width: 100% !important;
+}
+
+#chats ul {
+  margin: 0 !important;
+  padding: 0 !important;
+  gap: 0px !important;
+  list-style: none !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: start !important;
+  align-items: start !important;
+}
+
+#chats ul li {
+  width: 100% !important;
+  padding: 8px 16px !important;
+  border-radius: 8px !important;
+  border: none !important;
+}
+
+#chats ul li:hover {
+  cursor: pointer !important;
+}
+
+#chats ul li a {
+  text-decoration: none !important;
+  color: #f7f7f7 !important;
+}
+
+/* chat settings */
+
+#chat-settings {
+  padding: 8px 16px !important;
+  background-color: var(--secondary-background) !important;
+  border: 1px solid var(--primary-border) !important;
+  border-radius: 8px !important;
+  display: flex;
+  justify-content: start !important;
+  align-items: center !important;
+  cursor: pointer !important;
+}
+
+#profile-icon {
+  background-color: var(--primary-purple) !important;
+  height: 40px !important;
+  width: 40px !important;
+  border-radius: 50%;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+}
+
+#chat-settings ul {
+  margin: 0px 0px 0px 12px !important;
+  padding: 0px !important;
+  list-style: none !important;
+}
+
+#chat-settings ul li {
+  margin: 0px !important;
+  padding: 0px !important;
+}
+
+#chat-settings ul li:hover {
+  text-decoration: none !important;
+  background-color: transparent !important;
+}
+
+#chat-settings ul li:first-child {
+  font-size: 18px !important;
+  color: white !important;
+}
+
+#chat-settings ul li:last-child {
+  font-size: 14px !important;
+  color: var(--secondary) !important;
+}
+
+#dropup-menu {
+  padding: 8px 12px !important;
+  margin: 8px 0px !important;
+  width: 100% !important;
+  border: 1px solid var(--primary-border) !important;
+  background-color: var(--secondary-background) !important;
+}
+
+#dropup-menu ul {
+  margin: 0px !important;
+  padding: 0px !important;
+}
+
+#dropup-menu li {
+  margin: 0px !important;
+  padding: 8px 12px !important;
+}
+
+#dropup-menu li:first-child {
+  margin: 0px 0px 8px 0px !important;
+}
+
+#dropup-menu li:last-child {
+  margin: 8px 0px 0px 0px !important;
+}
+
+#dropup-menu hr {
+  margin: 0px !important;
+  padding: 0px !important;
+}
+
+#dropup-menu a {
+  text-decoration: none !important;
+  color: white !important;
+  display: flex !important;
+  justify-content: start !important;
+  align-items: center !important;
+}
+
+#dropup-menu Link {
+  margin: 0px !important;
+  padding: 0px !important;
+}
+
+#dropup-menu Link:hover {
+  background-color: transparent !important;
+}

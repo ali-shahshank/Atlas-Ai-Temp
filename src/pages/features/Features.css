@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--primary-background);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  color: var(--light) !important;
+}
+
+h6 {
+  color: var(--secondary) !important;
+  margin-bottom: 12px !important;
+  font-size: 16px !important;
+  font-weight: thin !important;
+}
+
+p {
+  color: var(--secondary) !important;
+}
+
+/* hero */
+#hero {
+  padding: 64px 24px !important;
+}
+
+#hero-img-container {
+  padding: 64px 24px !important;
+}
+
+#hero-img-container img {
+  border-radius: 28px !important;
+}
+
+@media (max-width: 599px) {
+  #hero {
+    padding: 32px 16px !important;
+  }
+  #hero-img-container {
+    padding: 0px 16px 24px 16px !important;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 959px) {
+  #hero {
+    padding: 48px 24px !important;
+  }
+  #hero-img-container {
+    padding: 48px 24px !important;
+  }
+}
+
+@media (min-width: 960px) and (max-width: 1279px) {
+  #hero {
+    padding: 64px 24px !important;
+  }
+  #hero-img-container {
+    padding: 64px 24px !important;
+  }
+}
+
+@media (max-width: 599px) {
+  #chat-completion {
+    padding: 40px 16px 20px 16px !important;
+  }
+  #image-processing {
+    padding: 20px 16px 20px 16px !important;
+  }
+  #advance-coding {
+    padding: 20px 16px 20px 16px !important;
+  }
+  #multi-language {
+    padding: 20px 16px 20px 16px !important;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 768px) {
+  #chat-completion {
+    padding: 40px 24px 20px 24px !important;
+  }
+  #image-processing {
+    padding: 40px 24px 20px 24px !important;
+  }
+  #advance-coding {
+    padding: 20px 24px 20px 24px !important;
+  }
+  #multi-language {
+    padding: 20px 24px 20px 24px !important;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  #chat-completion {
+    padding: 48px 24px 24px 24px !important;
+  }
+  #image-processing {
+    padding: 48px 24px 24px 24px !important;
+  }
+  #advance-coding {
+    padding: 24px 24px 24px 24px !important;
+  }
+  #multi-language {
+    padding: 24px 24px 24px 24px !important;
+  }
+}
+
+@media (min-width: 1025px) and (max-width: 1440px) {
+  #chat-completion {
+    padding: 64px 24px 24px 24px !important;
+  }
+  #image-processing {
+    padding: 64px 24px 24px 24px !important;
+  }
+  #advance-coding {
+    padding: 24px 24px 64px 24px !important;
+  }
+  #multi-language {
+    padding: 24px 24px 64px 24px !important;
+  }
+}
+
+.card {
+  border: 1px solid var(--secondary) !important;
+  border-radius: 28px !important;
+  background: transparent !important;
+}
+
+.card h4 {
+  margin-bottom: 32px !important;
+}
+.card p {
+  margin-bottom: 32px !important ;
+}
+
+.card ul {
+  list-style: none !important;
+  padding-left: 0 !important;
+}
+
+.card li {
+  color: var(--secondary) !important  ;
+}
+
+.card span {
+  color: var(--light) !important;
+}
+
+.card strong {
+  font-weight: 500 !important;
+}
